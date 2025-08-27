@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "reflecta Prototype v2",
+  "version": "0.2.0",
+  "description": "Polished prototype: friendly login, modern UI, hover credibility for all.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "REFLECTA"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "tabs", 
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+   "commands": {
+    "report-content": {
+      "suggested_key": {
+        "default": "Alt+R"
+      },
+      "description": "Report selected content with reflecta"
+    }
+  }
+}

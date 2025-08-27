@@ -1,0 +1,76 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>REFLECTA</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+      <div class="right">
+    
+        <div class="logo">
+        <img src="assets/pic.png" alt="T" />
+        <div>
+          <div class="title">REFLECTA</div>
+          <div class="subtitle">your mirror of reality</div>
+        </div>
+      </div>
+     
+      
+
+      
+      <div class="card1">
+        <div class="card-title">Source Reliability</div>
+        <div id="sourceRow" class="row">
+          <div class="pill" id="domain">–</div>
+          <div class="pill" id="rating">–</div>
+        </div>
+         <div style="display: flex;flex-direction: column; align-items: center;width:auto;margin-top: 12px;">
+          <button id="reportBtn" class="btn1 primary">Report current page</button>
+          <button id="helpBtn" class="btn1 ghost">How it works</button>
+        </div>
+      </div>
+
+      
+
+      <div class="card">
+        <div class="card-title">Community</div>
+        <div class="muted small" style="margin-bottom:8px;">Opt-in leaderboard with mock data.</div>
+        <!-- <div id="leaderboard"></div> -->
+         <div class="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <div class="lb-row"><span style="lb-name">Alice · 🛡️ Truth Seeker</span><span class="lb-score">150 pts</span></div>
+    <div class="lb-row"><span style="lb-name">Ben · 🧭 Source Scout</span><span class="lb-score">120 pts</span></div>
+    <div class="lb-row"><span style="lb-name">Cara · 🔎 Claim Checker</span><span class="lb-score">90 pts</span></div>
+    <div class="lb-row"><span style="lb-name">nana · 🌱 Newcomer</span><span class="lb-score">50 pts</span></div>
+  </div>
+      </div>
+    </div>
+    <div class="left "  >
+      <!-- <div style="text-align: right;text-decoration:underline">visit website</div> -->
+          <div class="panel">
+        <div class="greet" id="greet">Hello, Guest</div>
+      <div  id="authPanel">
+        <!-- Auth views injected here -->
+      </div>
+      </div>
+      <div>
+       <div class="status-row">
+        <div class="small">Reliability </div>
+        <label class="switch"><input id="toggleHover" type="checkbox"><span class="slider"></span></label>
+      </div>
+      <div class="status-row">
+        <div class="small">ai detection</div>
+        <label class="switch"><input id="toggleConfidence" type="checkbox"><span class="slider"></span></label>
+      </div>
+      </div>
+    </div>
+   
+   
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
